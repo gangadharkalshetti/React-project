@@ -11,31 +11,31 @@ function App() {
 
           <button 
           onClick={() => setcolor("red")}
-          className='bg-red px-8 py-2 rounded-full text-white'
+          className='px-8 py-2 rounded-full text-white'
           style={{background: "red"}}>
           Red</button>
           
           <button 
           onClick={() => setcolor("blue")}
-          className='bg-red px-8 py-2 rounded-full text-white'
+          className='px-8 py-2 rounded-full text-white'
           style={{background: "blue"}}>
           Blue</button>
 
           <button
           onClick={() => setcolor("green")}
-          className='bg-red px-8 py-2 rounded-full text-white'
+          className=' px-8 py-2 rounded-full text-white'
           style={{background: "green"}}>
           Green</button>
 
           <button 
           onClick={() => setcolor("black")}
-          className='bg-red px-8 py-2 rounded-full text-white'
+          className=' px-8 py-2 rounded-full text-white'
           style={{background: "black"}}>
           Black</button>
 
           <button 
           onClick={() => setcolor("orange")}
-          className='bg-red px-6 py-2 rounded-full text-white'
+          className=' px-6 py-2 rounded-full text-white'
           style={{background: "orange"}}>
           Orange</button>
 
