@@ -1,7 +1,7 @@
 import { useState } from "react"
 
 function App() {
-  const [color, setcolor] = useState("red")
+  const [color, setColor] = useState("red")
 
   return (
     <>
@@ -10,31 +10,31 @@ function App() {
         <div className='flex justify-center gap-3 flex-wrap bg-white rounded-full px-3 py-2'>
 
           <button 
-          onClick={() => setcolor("red")}
+          onClick={() => setColor("red")}
           className='px-8 py-2 rounded-full text-white'
           style={{background: "red"}}>
           Red</button>
           
           <button 
-          onClick={() => setcolor("blue")}
+          onClick={() => setColor("blue")}
           className='px-8 py-2 rounded-full text-white'
           style={{background: "blue"}}>
           Blue</button>
 
           <button
-          onClick={() => setcolor("green")}
+          onClick={() => setColor("green")}
           className=' px-8 py-2 rounded-full text-white'
           style={{background: "green"}}>
           Green</button>
 
           <button 
-          onClick={() => setcolor("black")}
+          onClick={() => setColor("black")}
           className=' px-8 py-2 rounded-full text-white'
           style={{background: "black"}}>
           Black</button>
 
           <button 
-          onClick={() => setcolor("orange")}
+          onClick={() => setColor("orange")}
           className=' px-6 py-2 rounded-full text-white'
           style={{background: "orange"}}>
           Orange</button>
